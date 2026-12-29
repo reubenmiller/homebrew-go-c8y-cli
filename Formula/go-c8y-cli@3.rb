@@ -5,7 +5,7 @@
 class GoC8yCliAT3 < Formula
   desc "Cumulocity command line tool (3.x)"
   homepage "https://c8y.app/"
-  version "3.0.0-beta.12"
+  version "3.0.0-beta.13"
   license "MIT"
 
   depends_on "bash" => :optional
@@ -16,8 +16,8 @@ class GoC8yCliAT3 < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.12/c8y_3.0.0-beta.12_macOS_amd64.tar.gz"
-      sha256 "d3aa17d3e75dcba7348721ca144d898a2efa23948af2e7c824eb0e0a1aa8dac7"
+      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.13/c8y_3.0.0-beta.13_macOS_amd64.tar.gz"
+      sha256 "8f20964e41b02c91ed81dab52ecb58d25e5799cfff4f25bd7a5333ae31ed88c1"
 
       define_method(:install) do
         bin.install "bin/c8y"
@@ -38,8 +38,8 @@ class GoC8yCliAT3 < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.12/c8y_3.0.0-beta.12_macOS_arm64.tar.gz"
-      sha256 "db97484627915f5a3e5daa4aaa36e285ea018de950c88a3cc794a8f2698f2ce2"
+      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.13/c8y_3.0.0-beta.13_macOS_arm64.tar.gz"
+      sha256 "a6b1621f17c0caf520af1340c3af11a3a957cc30740d9ae20a375c7f1b00395f"
 
       define_method(:install) do
         bin.install "bin/c8y"
@@ -63,8 +63,8 @@ class GoC8yCliAT3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.12/c8y_3.0.0-beta.12_linux_amd64.tar.gz"
-      sha256 "018118bd33c0520448d2758076632bb66c3550c99b697c9973e958d0917dc993"
+      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.13/c8y_3.0.0-beta.13_linux_amd64.tar.gz"
+      sha256 "9f10c2aaa8ca0795c6bd1f351fcb6f4b0c0dfe1fe6f06084bb29bbceba9c0ce5"
       define_method(:install) do
         bin.install "bin/c8y"
         man1.install Dir["share/man/man1/*"]
@@ -84,8 +84,8 @@ class GoC8yCliAT3 < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.12/c8y_3.0.0-beta.12_linux_armv6.tar.gz"
-      sha256 "308eb26f517ff1a4b6a136d020a7562f3ea9b2c527947be225519853e802038e"
+      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.13/c8y_3.0.0-beta.13_linux_armv6.tar.gz"
+      sha256 "840cf618e82940e6428fa8d78865e26979a9d4acc4cc29b877078e096b85f036"
       define_method(:install) do
         bin.install "bin/c8y"
         man1.install Dir["share/man/man1/*"]
@@ -105,8 +105,8 @@ class GoC8yCliAT3 < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.12/c8y_3.0.0-beta.12_linux_arm64.tar.gz"
-      sha256 "6bb60aea0c2d5bdb297cb3ecb55ae67bc295f479914648385524ba747ee1413c"
+      url "https://github.com/reubenmiller/go-c8y-cli/releases/download/v3.0.0-beta.13/c8y_3.0.0-beta.13_linux_arm64.tar.gz"
+      sha256 "3a0a70c2c6bfcbec085f17f65732f0deeda1175a09a29a0f1ddd32fad633c2ac"
       define_method(:install) do
         bin.install "bin/c8y"
         man1.install Dir["share/man/man1/*"]
